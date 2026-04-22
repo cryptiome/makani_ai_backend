@@ -1,0 +1,2002 @@
+{
+  "totalSamples": 222,
+  "correctPredictions": 207,
+  "wrongPredictions": 15,
+  "accuracy": 0.9324324324324325,
+  "averageConfidence": 0.8726590224751481,
+  "classificationReport": {
+    "King Fahd Outer Gate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 25.0
+    },
+    "King Fahd Gate from Mataf": {
+      "precision": 0.84,
+      "recall": 0.84,
+      "f1-score": 0.84,
+      "support": 25.0
+    },
+    "King Abdulaziz Gate": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9130434782608695,
+      "f1-score": 0.9130434782608695,
+      "support": 23.0
+    },
+    "Al-Fath Gate": {
+      "precision": 0.96,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.9230769230769231,
+      "support": 27.0
+    },
+    "Umrah Gate": {
+      "precision": 0.7586206896551724,
+      "recall": 0.88,
+      "f1-score": 0.8148148148148148,
+      "support": 25.0
+    },
+    "Masaa Entrance": {
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "f1-score": 0.9090909090909091,
+      "support": 23.0
+    },
+    "Safa": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 17.0
+    },
+    "Marwah": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 23.0
+    },
+    "Kaaba": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "accuracy": 0.9324324324324325,
+    "macro avg": {
+      "precision": 0.9360050133663328,
+      "recall": 0.9323886205045626,
+      "f1-score": 0.9333362361381686,
+      "support": 222.0
+    },
+    "weighted avg": {
+      "precision": 0.9359922484060416,
+      "recall": 0.9324324324324325,
+      "f1-score": 0.9333447666781001,
+      "support": 222.0
+    }
+  },
+  "confusionMatrix": [
+    [
+      25,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      21,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      21,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      24,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      0,
+      22,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      20,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      34
+    ]
+  ],
+  "labelOrder": [
+    {
+      "placeId": "place_001",
+      "nameEn": "King Fahd Outer Gate",
+      "folderName": "fahdGate"
+    },
+    {
+      "placeId": "place_002",
+      "nameEn": "King Fahd Gate from Mataf",
+      "folderName": "fahdGateMataf"
+    },
+    {
+      "placeId": "place_003",
+      "nameEn": "King Abdulaziz Gate",
+      "folderName": "abdulazizGate"
+    },
+    {
+      "placeId": "place_004",
+      "nameEn": "Al-Fath Gate",
+      "folderName": "alFathGate"
+    },
+    {
+      "placeId": "place_005",
+      "nameEn": "Umrah Gate",
+      "folderName": "umrahGate"
+    },
+    {
+      "placeId": "place_006",
+      "nameEn": "Masaa Entrance",
+      "folderName": "masaaEntrance"
+    },
+    {
+      "placeId": "place_007",
+      "nameEn": "Safa",
+      "folderName": "safa"
+    },
+    {
+      "placeId": "place_008",
+      "nameEn": "Marwah",
+      "folderName": "marwah"
+    },
+    {
+      "placeId": "place_009",
+      "nameEn": "Kaaba",
+      "folderName": "kaab"
+    }
+  ],
+  "detailedResults": [
+    {
+      "imageName": "fahdGate_01.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8346652388572693
+    },
+    {
+      "imageName": "fahdGate_02.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8167113065719604
+    },
+    {
+      "imageName": "fahdGate_03.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.7982938289642334
+    },
+    {
+      "imageName": "fahdGate_04.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8559235334396362
+    },
+    {
+      "imageName": "fahdGate_05.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8624184131622314
+    },
+    {
+      "imageName": "fahdGate_06.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.9041650295257568
+    },
+    {
+      "imageName": "fahdGate_07.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8843314051628113
+    },
+    {
+      "imageName": "fahdGate_08.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8496160507202148
+    },
+    {
+      "imageName": "fahdGate_09.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.7926427125930786
+    },
+    {
+      "imageName": "fahdGate_10.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8478813171386719
+    },
+    {
+      "imageName": "fahdGate_11.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8840708136558533
+    },
+    {
+      "imageName": "fahdGate_12.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8656570911407471
+    },
+    {
+      "imageName": "fahdGate_13.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8086344003677368
+    },
+    {
+      "imageName": "fahdGate_14.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8070926070213318
+    },
+    {
+      "imageName": "fahdGate_15.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8296490907669067
+    },
+    {
+      "imageName": "fahdGate_16.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8481225967407227
+    },
+    {
+      "imageName": "fahdGate_17.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8359307646751404
+    },
+    {
+      "imageName": "fahdGate_18.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8599351644515991
+    },
+    {
+      "imageName": "fahdGate_19.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.794542670249939
+    },
+    {
+      "imageName": "fahdGate_20.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.8105221390724182
+    },
+    {
+      "imageName": "fahdGate_21.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.774205207824707
+    },
+    {
+      "imageName": "fahdGate_22.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": true,
+      "confidence": 0.783069908618927
+    },
+    {
+      "imageName": "fahdGate_23.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": false,
+      "confidence": 0.7445393800735474
+    },
+    {
+      "imageName": "fahdGate_24.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": false,
+      "confidence": 0.7300397753715515
+    },
+    {
+      "imageName": "fahdGate_25.jpg",
+      "folderName": "fahdGate",
+      "truePlaceId": "place_001",
+      "predictedPlaceId": "place_001",
+      "success": false,
+      "confidence": 0.7305512428283691
+    },
+    {
+      "imageName": "fahdGateMataf_01.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.800096869468689
+    },
+    {
+      "imageName": "fahdGateMataf_02.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8573676347732544
+    },
+    {
+      "imageName": "fahdGateMataf_03.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.9031566977500916
+    },
+    {
+      "imageName": "fahdGateMataf_04.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.9125053882598877
+    },
+    {
+      "imageName": "fahdGateMataf_05.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.878322958946228
+    },
+    {
+      "imageName": "fahdGateMataf_06.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.9042977094650269
+    },
+    {
+      "imageName": "fahdGateMataf_07.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8981250524520874
+    },
+    {
+      "imageName": "fahdGateMataf_08.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.878050684928894
+    },
+    {
+      "imageName": "fahdGateMataf_09.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8426860570907593
+    },
+    {
+      "imageName": "fahdGateMataf_10.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.7605426907539368
+    },
+    {
+      "imageName": "fahdGateMataf_11.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.883522629737854
+    },
+    {
+      "imageName": "fahdGateMataf_12.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8696775436401367
+    },
+    {
+      "imageName": "fahdGateMataf_13.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8869308233261108
+    },
+    {
+      "imageName": "fahdGateMataf_14.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8985062837600708
+    },
+    {
+      "imageName": "fahdGateMataf_15.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.9075503349304199
+    },
+    {
+      "imageName": "fahdGateMataf_16.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8704301118850708
+    },
+    {
+      "imageName": "fahdGateMataf_17.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.9324638843536377
+    },
+    {
+      "imageName": "fahdGateMataf_18.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8782190680503845
+    },
+    {
+      "imageName": "fahdGateMataf_19.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8401694297790527
+    },
+    {
+      "imageName": "fahdGateMataf_20.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8159920573234558
+    },
+    {
+      "imageName": "fahdGateMataf_21.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8617186546325684
+    },
+    {
+      "imageName": "fahdGateMataf_22.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8669154047966003
+    },
+    {
+      "imageName": "fahdGateMataf_23.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8632569313049316
+    },
+    {
+      "imageName": "fahdGateMataf_24.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8348232507705688
+    },
+    {
+      "imageName": "fahdGateMataf_25.jpg",
+      "folderName": "fahdGateMataf",
+      "truePlaceId": "place_002",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8019019365310669
+    },
+    {
+      "imageName": "abdulazizGate_01.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8274619579315186
+    },
+    {
+      "imageName": "abdulazizGate_02.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8789583444595337
+    },
+    {
+      "imageName": "abdulazizGate_03.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8888675570487976
+    },
+    {
+      "imageName": "abdulazizGate_04.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.9163258075714111
+    },
+    {
+      "imageName": "abdulazizGate_05.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.9099544286727905
+    },
+    {
+      "imageName": "abdulazizGate_06.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.909163236618042
+    },
+    {
+      "imageName": "abdulazizGate_07.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8830979466438293
+    },
+    {
+      "imageName": "abdulazizGate_08.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.846015453338623
+    },
+    {
+      "imageName": "abdulazizGate_09.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8402279615402222
+    },
+    {
+      "imageName": "abdulazizGate_10.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8727389574050903
+    },
+    {
+      "imageName": "abdulazizGate_11.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.9096575975418091
+    },
+    {
+      "imageName": "abdulazizGate_12.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8662732839584351
+    },
+    {
+      "imageName": "abdulazizGate_13.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.869451105594635
+    },
+    {
+      "imageName": "abdulazizGate_14.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8766276836395264
+    },
+    {
+      "imageName": "abdulazizGate_15.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8980461955070496
+    },
+    {
+      "imageName": "abdulazizGate_16.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8902185559272766
+    },
+    {
+      "imageName": "abdulazizGate_17.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8671897649765015
+    },
+    {
+      "imageName": "abdulazizGate_18.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8890095949172974
+    },
+    {
+      "imageName": "abdulazizGate_19.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.8643656969070435
+    },
+    {
+      "imageName": "abdulazizGate_20.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.9020946025848389
+    },
+    {
+      "imageName": "abdulazizGate_21.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.9004364013671875
+    },
+    {
+      "imageName": "abdulazizGate_22.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.884854257106781
+    },
+    {
+      "imageName": "abdulazizGate_23.jpg",
+      "folderName": "abdulazizGate",
+      "truePlaceId": "place_003",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8107097148895264
+    },
+    {
+      "imageName": "alFathGate_01.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9218494296073914
+    },
+    {
+      "imageName": "alFathGate_02.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8869250416755676
+    },
+    {
+      "imageName": "alFathGate_03.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.849677562713623
+    },
+    {
+      "imageName": "alFathGate_04.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8558897972106934
+    },
+    {
+      "imageName": "alFathGate_05.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9217749834060669
+    },
+    {
+      "imageName": "alFathGate_06.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8925774097442627
+    },
+    {
+      "imageName": "alFathGate_07.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8744693398475647
+    },
+    {
+      "imageName": "alFathGate_08.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8566730618476868
+    },
+    {
+      "imageName": "alFathGate_09.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8837304711341858
+    },
+    {
+      "imageName": "alFathGate_10.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8532137870788574
+    },
+    {
+      "imageName": "alFathGate_11.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.832966685295105
+    },
+    {
+      "imageName": "alFathGate_12.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8287431597709656
+    },
+    {
+      "imageName": "alFathGate_13.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8380343914031982
+    },
+    {
+      "imageName": "alFathGate_14.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8275762796401978
+    },
+    {
+      "imageName": "alFathGate_15.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8779796361923218
+    },
+    {
+      "imageName": "alFathGate_16.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9088366031646729
+    },
+    {
+      "imageName": "alFathGate_17.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9221941232681274
+    },
+    {
+      "imageName": "alFathGate_18.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9148290753364563
+    },
+    {
+      "imageName": "alFathGate_19.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9089486002922058
+    },
+    {
+      "imageName": "alFathGate_20.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.913438618183136
+    },
+    {
+      "imageName": "alFathGate_21.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.9212239980697632
+    },
+    {
+      "imageName": "alFathGate_22.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.877145528793335
+    },
+    {
+      "imageName": "alFathGate_23.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8914351463317871
+    },
+    {
+      "imageName": "alFathGate_24.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_004",
+      "success": true,
+      "confidence": 0.8693490028381348
+    },
+    {
+      "imageName": "alFathGate_25.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.7859509587287903
+    },
+    {
+      "imageName": "alFathGate_26.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.794211745262146
+    },
+    {
+      "imageName": "alFathGate_27.jpg",
+      "folderName": "alFathGate",
+      "truePlaceId": "place_004",
+      "predictedPlaceId": "place_006",
+      "success": false,
+      "confidence": 0.7499003410339355
+    },
+    {
+      "imageName": "umrahGate_01.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8398486971855164
+    },
+    {
+      "imageName": "umrahGate_02.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8712348937988281
+    },
+    {
+      "imageName": "umrahGate_03.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8972049355506897
+    },
+    {
+      "imageName": "umrahGate_04.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8927249312400818
+    },
+    {
+      "imageName": "umrahGate_05.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8513848185539246
+    },
+    {
+      "imageName": "umrahGate_06.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8406201601028442
+    },
+    {
+      "imageName": "umrahGate_07.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8581008911132812
+    },
+    {
+      "imageName": "umrahGate_08.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.886493444442749
+    },
+    {
+      "imageName": "umrahGate_09.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8869423866271973
+    },
+    {
+      "imageName": "umrahGate_10.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8882389664649963
+    },
+    {
+      "imageName": "umrahGate_11.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8906822204589844
+    },
+    {
+      "imageName": "umrahGate_12.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8275293707847595
+    },
+    {
+      "imageName": "umrahGate_13.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8491566181182861
+    },
+    {
+      "imageName": "umrahGate_14.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.892889678478241
+    },
+    {
+      "imageName": "umrahGate_15.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_003",
+      "success": true,
+      "confidence": 0.886158287525177
+    },
+    {
+      "imageName": "umrahGate_16.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8582499027252197
+    },
+    {
+      "imageName": "umrahGate_17.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.84270840883255
+    },
+    {
+      "imageName": "umrahGate_18.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_002",
+      "success": true,
+      "confidence": 0.8170729875564575
+    },
+    {
+      "imageName": "umrahGate_19.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8541728258132935
+    },
+    {
+      "imageName": "umrahGate_20.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8770824670791626
+    },
+    {
+      "imageName": "umrahGate_21.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.9039104580879211
+    },
+    {
+      "imageName": "umrahGate_22.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8820015788078308
+    },
+    {
+      "imageName": "umrahGate_23.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8824117183685303
+    },
+    {
+      "imageName": "umrahGate_24.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8580000400543213
+    },
+    {
+      "imageName": "umrahGate_25.jpg",
+      "folderName": "umrahGate",
+      "truePlaceId": "place_005",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8367021083831787
+    },
+    {
+      "imageName": "masaaEntrance_01.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9018768668174744
+    },
+    {
+      "imageName": "masaaEntrance_02.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9066193699836731
+    },
+    {
+      "imageName": "masaaEntrance_03.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9331379532814026
+    },
+    {
+      "imageName": "masaaEntrance_04.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8998275399208069
+    },
+    {
+      "imageName": "masaaEntrance_05.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9286971092224121
+    },
+    {
+      "imageName": "masaaEntrance_06.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9041357040405273
+    },
+    {
+      "imageName": "masaaEntrance_07.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9023391008377075
+    },
+    {
+      "imageName": "masaaEntrance_08.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8467957377433777
+    },
+    {
+      "imageName": "masaaEntrance_09.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8547033071517944
+    },
+    {
+      "imageName": "masaaEntrance_10.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.7862592339515686
+    },
+    {
+      "imageName": "masaaEntrance_11.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_005",
+      "success": true,
+      "confidence": 0.8002631068229675
+    },
+    {
+      "imageName": "masaaEntrance_12.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8908027410507202
+    },
+    {
+      "imageName": "masaaEntrance_13.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8947311043739319
+    },
+    {
+      "imageName": "masaaEntrance_14.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.925878643989563
+    },
+    {
+      "imageName": "masaaEntrance_15.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.912869930267334
+    },
+    {
+      "imageName": "masaaEntrance_16.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9143844842910767
+    },
+    {
+      "imageName": "masaaEntrance_17.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8709431886672974
+    },
+    {
+      "imageName": "masaaEntrance_18.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8696938157081604
+    },
+    {
+      "imageName": "masaaEntrance_19.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8898347616195679
+    },
+    {
+      "imageName": "masaaEntrance_20.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9024063348770142
+    },
+    {
+      "imageName": "masaaEntrance_21.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9083232879638672
+    },
+    {
+      "imageName": "masaaEntrance_22.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.9086283445358276
+    },
+    {
+      "imageName": "masaaEntrance_23.jpg",
+      "folderName": "masaaEntrance",
+      "truePlaceId": "place_006",
+      "predictedPlaceId": "place_006",
+      "success": true,
+      "confidence": 0.8713308572769165
+    },
+    {
+      "imageName": "safa_01.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.779829204082489
+    },
+    {
+      "imageName": "safa_02.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8555071353912354
+    },
+    {
+      "imageName": "safa_03.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.914088249206543
+    },
+    {
+      "imageName": "safa_04.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9056840538978577
+    },
+    {
+      "imageName": "safa_05.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9331548810005188
+    },
+    {
+      "imageName": "safa_06.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9169647097587585
+    },
+    {
+      "imageName": "safa_07.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8761288523674011
+    },
+    {
+      "imageName": "safa_08.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8486101627349854
+    },
+    {
+      "imageName": "safa_09.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8154528141021729
+    },
+    {
+      "imageName": "safa_10.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8715771436691284
+    },
+    {
+      "imageName": "safa_11.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.913404107093811
+    },
+    {
+      "imageName": "safa_12.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.8925156593322754
+    },
+    {
+      "imageName": "safa_13.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9144331216812134
+    },
+    {
+      "imageName": "safa_14.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9097436666488647
+    },
+    {
+      "imageName": "safa_15.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9062379598617554
+    },
+    {
+      "imageName": "safa_16.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9023839235305786
+    },
+    {
+      "imageName": "safa_17.jpg",
+      "folderName": "safa",
+      "truePlaceId": "place_007",
+      "predictedPlaceId": "place_007",
+      "success": true,
+      "confidence": 0.9153159856796265
+    },
+    {
+      "imageName": "marwah_01.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.7985766530036926
+    },
+    {
+      "imageName": "marwah_02.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.7550826072692871
+    },
+    {
+      "imageName": "marwah_03.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.763649582862854
+    },
+    {
+      "imageName": "marwah_04.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.879906177520752
+    },
+    {
+      "imageName": "marwah_05.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.9350351095199585
+    },
+    {
+      "imageName": "marwah_06.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.9134117364883423
+    },
+    {
+      "imageName": "marwah_07.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.8920481204986572
+    },
+    {
+      "imageName": "marwah_08.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.8668882250785828
+    },
+    {
+      "imageName": "marwah_09.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.863998293876648
+    },
+    {
+      "imageName": "marwah_10.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.9053224325180054
+    },
+    {
+      "imageName": "marwah_11.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.9037159085273743
+    },
+    {
+      "imageName": "marwah_12.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.8772441744804382
+    },
+    {
+      "imageName": "marwah_13.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.861457109451294
+    },
+    {
+      "imageName": "marwah_14.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.9002742171287537
+    },
+    {
+      "imageName": "marwah_15.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.91213059425354
+    },
+    {
+      "imageName": "marwah_16.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.8825764656066895
+    },
+    {
+      "imageName": "marwah_17.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": false,
+      "confidence": 0.7252262830734253
+    },
+    {
+      "imageName": "marwah_18.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.7922860383987427
+    },
+    {
+      "imageName": "marwah_19.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.7600412964820862
+    },
+    {
+      "imageName": "marwah_20.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": false,
+      "confidence": 0.7183083295822144
+    },
+    {
+      "imageName": "marwah_21.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": false,
+      "confidence": 0.7388515472412109
+    },
+    {
+      "imageName": "marwah_22.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": true,
+      "confidence": 0.7711614966392517
+    },
+    {
+      "imageName": "marwah_23.jpg",
+      "folderName": "marwah",
+      "truePlaceId": "place_008",
+      "predictedPlaceId": "place_008",
+      "success": false,
+      "confidence": 0.730270266532898
+    },
+    {
+      "imageName": "kaab_01.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.922203004360199
+    },
+    {
+      "imageName": "kaab_02.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9458385109901428
+    },
+    {
+      "imageName": "kaab_03.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9266729354858398
+    },
+    {
+      "imageName": "kaab_04.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.938022255897522
+    },
+    {
+      "imageName": "kaab_05.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.8875658512115479
+    },
+    {
+      "imageName": "kaab_06.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9495609998703003
+    },
+    {
+      "imageName": "kaab_07.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9317966103553772
+    },
+    {
+      "imageName": "kaab_08.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.932719886302948
+    },
+    {
+      "imageName": "kaab_09.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9477056264877319
+    },
+    {
+      "imageName": "kaab_10.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9079092741012573
+    },
+    {
+      "imageName": "kaab_11.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9369726181030273
+    },
+    {
+      "imageName": "kaab_12.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.94328773021698
+    },
+    {
+      "imageName": "kaab_13.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9150693416595459
+    },
+    {
+      "imageName": "kaab_14.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9034948945045471
+    },
+    {
+      "imageName": "kaab_15.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9147382974624634
+    },
+    {
+      "imageName": "kaab_16.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9085837006568909
+    },
+    {
+      "imageName": "kaab_17.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.953372597694397
+    },
+    {
+      "imageName": "kaab_18.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9076427221298218
+    },
+    {
+      "imageName": "kaab_19.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9289537668228149
+    },
+    {
+      "imageName": "kaab_20.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9264995455741882
+    },
+    {
+      "imageName": "kaab_21.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.929103672504425
+    },
+    {
+      "imageName": "kaab_22.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9145743250846863
+    },
+    {
+      "imageName": "kaab_23.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.8805515766143799
+    },
+    {
+      "imageName": "kaab_24.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9273891448974609
+    },
+    {
+      "imageName": "kaab_25.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9244318604469299
+    },
+    {
+      "imageName": "kaab_26.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9337910413742065
+    },
+    {
+      "imageName": "kaab_27.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9455273151397705
+    },
+    {
+      "imageName": "kaab_28.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9646430015563965
+    },
+    {
+      "imageName": "kaab_29.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9304496049880981
+    },
+    {
+      "imageName": "kaab_30.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9400978088378906
+    },
+    {
+      "imageName": "kaab_31.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9350570440292358
+    },
+    {
+      "imageName": "kaab_32.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9076683521270752
+    },
+    {
+      "imageName": "kaab_33.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9372637271881104
+    },
+    {
+      "imageName": "kaab_34.jpg",
+      "folderName": "kaab",
+      "truePlaceId": "place_009",
+      "predictedPlaceId": "place_009",
+      "success": true,
+      "confidence": 0.9549120664596558
+    }
+  ]
+}

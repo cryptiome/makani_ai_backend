@@ -1,0 +1,92 @@
+[
+    {
+      "placeId": "place_001",
+      "folderName": "fahdGate",
+      "nameAr": "بوابة الملك فهد الخارجي",
+      "nameEn": "King Fahd Outer Gate",
+      "category": "gate",
+      "lat": 21.4211324,
+      "lng": 39.8239934,
+      "isActive": true
+    },
+    {
+      "placeId": "place_002",
+      "folderName": "fahdGateMataf",
+      "nameAr": "باب الملك فهد من صحن المطاف",
+      "nameEn": "King Fahd Gate from Mataf",
+      "category": "gate",
+      "lat": 21.4219920,
+      "lng": 39.8257808,
+      "isActive": true
+    },
+    {
+      "placeId": "place_003",
+      "folderName": "abdulazizGate",
+      "nameAr": "باب الملك عبدالعزيز",
+      "nameEn": "King Abdulaziz Gate",
+      "category": "gate",
+      "lat": 21.4218493,
+      "lng": 39.8261901,
+      "isActive": true
+    },
+    {
+      "placeId": "place_004",
+      "folderName": "alFathGate",
+      "nameAr": "باب الفتح",
+      "nameEn": "Al-Fath Gate",
+      "category": "gate",
+      "lat": 21.4231696,
+      "lng": 39.8262776,
+      "isActive": true
+    },
+    {
+      "placeId": "place_005",
+      "folderName": "umrahGate",
+      "nameAr": "باب العمرة",
+      "nameEn": "Umrah Gate",
+      "category": "gate",
+      "lat": 21.4225850,
+      "lng": 39.8254901,
+      "isActive": true
+    },
+    {
+      "placeId": "place_006",
+      "folderName": "masaaEntrance",
+      "nameAr": "مدخل المسعى",
+      "nameEn": "Masaa Entrance",
+      "category": "entrance",
+      "lat": 21.4224892,
+      "lng": 39.8267169,
+      "isActive": true
+    },
+    {
+      "placeId": "place_007",
+      "folderName": "safa",
+      "nameAr": "الصفا",
+      "nameEn": "Safa",
+      "category": "ritual_area",
+      "lat": 21.421836630252027,
+      "lng": 39.82749357294441,
+      "isActive": true
+    },
+    {
+      "placeId": "place_008",
+      "folderName": "marwah",
+      "nameAr": "المروة",
+      "nameEn": "Marwah",
+      "category": "ritual_area",
+      "lat": 21.425251775933074,
+      "lng": 39.827251699153685,
+      "isActive": true
+    },
+    {
+      "placeId": "place_009",
+      "folderName": "kaab",
+      "nameAr": "الكعبة",
+      "nameEn": "Kaaba",
+      "category": "landmark",
+      "lat": 21.422485, 
+      "lng": 39.826237,
+      "isActive": true
+    }
+  ]
